@@ -8,3 +8,5 @@ Shared Renovate preset for lilregie repos. Extend it from a repo's `renovate.jso
   "extends": ["github>lilregie/renovate-config"]
 }
 ```
+
+Validate changes with `mise run check` (needs Docker).
