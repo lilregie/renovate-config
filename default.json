@@ -29,6 +29,12 @@
       "groupName": "golangci-lint"
     },
     {
+      "description": "zizmor in mise.toml and zizmor-action with its version input, including patch releases: the action only runs zizmor versions it ships a lock for",
+      "matchDepNames": ["zizmor", "ghcr.io/zizmorcore/zizmor", "zizmorcore/zizmor-action"],
+      "groupName": "zizmor",
+      "enabled": true
+    },
+    {
       "matchPackageNames": ["github.com/aws/**"],
       "groupName": "aws dependencies"
     }
