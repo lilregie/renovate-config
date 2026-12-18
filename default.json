@@ -3,7 +3,7 @@
   "extends": [
     "config:recommended",
     "monorepo:aws-sdk-go-v2",
-    "helpers:pinGitHubActionDigests"
+    "helpers:pinGitHubActionDigestsToSemver"
   ],
   "postUpdateOptions": ["gomodTidy"],
   "packageRules": [
